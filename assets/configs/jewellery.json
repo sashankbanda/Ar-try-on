@@ -1,0 +1,72 @@
+{
+  "jewel1": {
+    "path": "assets/jewellery/1.png",
+    "x": 0,
+    "y": 10,
+    "dw": 0.45,
+    "dh": 0.25
+  },
+  "jewel2": {
+    "path": "assets/jewellery/2.png",
+    "x": -30,
+    "y": 0,
+    "dw": 0.6,
+    "dh": 0.3
+  },
+  "jewel3": {
+    "path": "assets/jewellery/3.png",
+    "x": 0,
+    "y": 0,
+    "dw": 0.6,
+    "dh": 0.3
+  },
+  "jewel4": {
+    "path": "assets/jewellery/4.png",
+    "x": 0,
+    "y": 0,
+    "dw": 0.6,
+    "dh": 0.3
+  },
+  "jewel5": {
+    "path": "assets/jewellery/necklace1.png",
+    "type": "necklace",  
+    "x": 0,
+    "y": 10,
+    "dw": 0.6,
+    "dh": 0.4
+  },
+  "jewel6": {
+    "path": "assets/jewellery/necklace2.png",
+    "type": "necklace",  
+    "x": -30,
+    "y": 0,
+    "dw": 0.6,
+    "dh": 0.5
+  },
+  "jewel7": {
+    "path": "assets/jewellery/earrings1.png",
+    "type": "earring",  
+    "x": 10,  
+    "y": 0,   
+    "dw": 0.3, 
+    "dh": 0.3
+  },
+  "jewel8": {
+    "path": "assets/jewellery/ring1.png",
+    "type": "ring",      
+    "x": 0,
+    "y": 0,
+    "dw": 1.5,
+    "dh": 1.5
+  },
+  "jewel9": {
+    "path": "assets/jewellery/bracelet.png",
+    "type": "bracelet",  
+    "x": 0,
+    "y": 0,
+    "dw": 0.2,
+    "dh": 0.2
+  }
+
+  
+}

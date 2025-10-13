@@ -1,0 +1,7 @@
+.*
+!/.gitignore
+venv
+assets\test_video
+captures
+dist
+assets\model
